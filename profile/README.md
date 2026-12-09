@@ -16,7 +16,7 @@ No. Nothing here is ready for learners. Your course materials are in your own co
 
 ## GA team members
 
-Need access? Make sure you have a personal GitHub account with two-factor authentication (2FA) enabled, then submit the request form with your role and the team or program you're joining. Access is granted to the whole organization, not repository by repository.
+Need access? Use a personal GitHub account and turn on two-factor authentication (2FA), then submit the request form with your role and the team or program you're joining. Access is granted to the whole organization, not repository by repository.
 
 <a href="https://form.asana.com/?k=1z-DuLtzVzJRM5wp7UA8JQ&amp;d=2099496100560"><img src="images/button-request-access.png" alt="Request GitHub org access" width="320"></a>
 
